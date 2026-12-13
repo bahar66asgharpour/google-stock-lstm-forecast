@@ -29,7 +29,7 @@ df = yf.Ticker("GOOG").history(start="2016-01-01", end="2026-11-28")   # end is 
 df.to_csv("Google.csv")
 
 
-- Source: **- Source: Yahoo Finance via the [`yfinance`](https://github.com/ranaroussi/yfinance) library, ticker `GOOG` (Alphabet Class C), daily prices adjusted for splits and dividends. See https://finance.yahoo.com/quote/GOOG/history/**
+**- Source: Yahoo Finance via the [`yfinance`](https://github.com/ranaroussi/yfinance) library, ticker `GOOG` (Alphabet Class C), daily prices adjusted for splits and dividends. See https://finance.yahoo.com/quote/GOOG/history/**
 
 ## Method
 

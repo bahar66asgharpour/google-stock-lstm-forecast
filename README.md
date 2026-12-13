@@ -21,10 +21,13 @@ An LSTM model that predicts the **next-day return** of Alphabet Class C (GOOG) s
 Daily stock returns are close to random noise, so this outcome is common. The project's value is the evaluation setup, not a trading signal.
 
 ## Data
-ب
+
 import yfinance as yf
+
 df = yf.Ticker("GOOG").history(start="2016-01-01", end="2026-11-28")   # end is exclusive
+
 df.to_csv("Google.csv")
+
 
 - Source: **- Source: Yahoo Finance via the [`yfinance`](https://github.com/ranaroussi/yfinance) library, ticker `GOOG` (Alphabet Class C), daily prices adjusted for splits and dividends. See https://finance.yahoo.com/quote/GOOG/history/**
 

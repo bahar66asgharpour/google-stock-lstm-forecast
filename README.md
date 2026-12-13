@@ -1,6 +1,6 @@
 # Google Stock Next-Day Forecast with LSTM
 
-An LSTM model that predicts the **next-day return** of Google (Alphabet) stock from the previous 60 trading days, and is evaluated honestly against a naive baseline ("tomorrow = today").
+An LSTM model that predicts the **next-day return** of Alphabet Class C (GOOG) stock from the previous 60 trading days, and is evaluated honestly against a naive baseline ("tomorrow = today").
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bahar66asgharpour/google-stock-lstm-forecast/blob/main/lstm_google_stock.ipynb)
 
@@ -21,9 +21,12 @@ An LSTM model that predicts the **next-day return** of Google (Alphabet) stock f
 Daily stock returns are close to random noise, so this outcome is common. The project's value is the evaluation setup, not a trading signal.
 
 ## Data
+ب
+import yfinance as yf
+df = yf.Ticker("GOOG").history(start="2016-01-01", end="2026-11-28")   # end is exclusive
+df.to_csv("Google.csv")
 
-- `Google.csv`: daily OHLCV data (Open, High, Low, Close, Volume, plus Dividends and Stock Splits) for Google/Alphabet, 2016-01-04 to 2026-11-27 (2,742 trading days).
-- Source: **[add where you got the data, and check its terms of use before redistributing]**
+- Source: **- Source: Yahoo Finance via the [`yfinance`](https://github.com/ranaroussi/yfinance) library, ticker `GOOG` (Alphabet Class C), daily prices adjusted for splits and dividends. See https://finance.yahoo.com/quote/GOOG/history/**
 
 ## Method
 
